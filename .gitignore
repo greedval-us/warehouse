@@ -160,3 +160,9 @@ dist
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Shared project instructions and local Codex state
+!/AGENTS.md
+/.codex-rules/
+/AGENTS.local.md
+/AGENTS.override.md
